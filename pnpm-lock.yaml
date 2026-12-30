@@ -251,10 +251,10 @@ importers:
         version: 8.77.0(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       copy-webpack-plugin:
         specifier: ^14.0.0
-        version: 14.0.0(webpack@5.114.4)
+        version: 14.0.0(webpack@5.114.5)
       css-loader:
         specifier: ^7.1.5
-        version: 7.1.5(webpack@5.114.4)
+        version: 7.1.5(webpack@5.114.5)
       eslint:
         specifier: ^10.17.0
         version: 10.17.0(supports-color@8.1.1)
@@ -290,7 +290,7 @@ importers:
         version: 17.15.1
       html-webpack-plugin:
         specifier: ^5.6.8
-        version: 5.6.8(webpack@5.114.4)
+        version: 5.6.8(webpack@5.114.5)
       husky:
         specifier: ^9.1.7
         version: 9.1.7
@@ -302,7 +302,7 @@ importers:
         version: 30.5.2(supports-color@8.1.1)
       mini-css-extract-plugin:
         specifier: ^2.10.2
-        version: 2.10.2(webpack@5.114.4)
+        version: 2.10.2(webpack@5.114.5)
       msw:
         specifier: ^1.3.5
         version: 1.3.5(@types/node@26.6.12)(supports-color@8.1.1)(typescript@6.0.3)
@@ -314,7 +314,7 @@ importers:
         version: 29.4.16(@babel/core@7.29.7(supports-color@8.1.1))(@jest/transform@30.5.2(supports-color@8.1.1))(@jest/types@30.5.1)(babel-jest@30.5.2(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(jest-util@30.5.1)(jest@30.5.2(@types/node@26.6.12)(supports-color@8.1.1))(typescript@6.0.3)
       ts-loader:
         specifier: ^9.6.2
-        version: 9.6.2(typescript@6.0.3)(webpack@5.114.4)
+        version: 9.6.2(typescript@6.0.3)(webpack@5.114.5)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -322,14 +322,14 @@ importers:
         specifier: ^8.14.1
         version: 8.14.1
       webpack:
-        specifier: ^5.114.4
-        version: 5.114.4(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack-cli@8.0.0)
+        specifier: ^5.114.5
+        version: 5.114.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack-cli@8.0.0)
       webpack-cli:
         specifier: ^8.0.0
-        version: 8.0.0(js-yaml@4.3.2)(json5@2.2.3)(webpack-dev-server@6.4.1)(webpack@5.114.4)
+        version: 8.0.0(js-yaml@4.3.2)(json5@2.2.3)(webpack-dev-server@6.4.1)(webpack@5.114.5)
       webpack-dev-server:
         specifier: ^6.4.1
-        version: 6.4.1(supports-color@8.1.1)(webpack-cli@8.0.0)(webpack@5.114.4)
+        version: 6.4.1(supports-color@8.1.1)(webpack-cli@8.0.0)(webpack@5.114.5)
 
 packages:
 
@@ -3478,8 +3478,8 @@ packages:
   minimist@1.2.8:
     resolution: {integrity: sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==}
 
-  minimizer-webpack-plugin@5.16.2:
-    resolution: {integrity: sha512-qmfj7mgZ5d70MBx5pzX9kFuOo2CKJl5Vsg+deZsVWtnAhNcxCEjhfVIDJlyNotDOcxFVdgaHjhAvjDG1/TuHSQ==}
+  minimizer-webpack-plugin@5.16.3:
+    resolution: {integrity: sha512-zNLr2mFgEdxh82a73iYXiTWcEPAJwUwDxcwVIjOchnVeqmD+MGaLTrdNfVAZp3+I5j0GGFMV0kGcZ5T5W3kk8A==}
     engines: {node: '>= 10.13.0'}
     peerDependencies:
       '@minify-html/node': '*'
@@ -4037,6 +4037,16 @@ packages:
       webpack:
         optional: true
 
+  schema-utils@4.8.8:
+    resolution: {integrity: sha512-wwFYd8/1KlKvV3MV5zGIr0EjWXyex+2OMrtQSDmhtQDLOYeTpW03esDLL5gYpkSeu8umKhz/0yn5XeO5LHV60g==}
+    engines: {node: '>= 10.13.0'}
+    hasBin: true
+    peerDependencies:
+      webpack: ^5.0.0
+    peerDependenciesMeta:
+      webpack:
+        optional: true
+
   semver@6.3.1:
     resolution: {integrity: sha512-BR7VvDCVHO+q2xBEWskxS6DJE1qRnb7DxzUrogb71CWoSficBxYsiAGd+Kl0mmq/MprG9yArRkyrQxTO6XjMzA==}
     hasBin: true
@@ -4560,8 +4570,8 @@ packages:
     resolution: {integrity: sha512-OjcooOB+EABwfODAWGMN+SU8RLET9q1maeasrRq1gHprkMwRV0N6xwEOrZsHyZPuNFBaY6StBn9TZUIOgXPHig==}
     engines: {node: '>=10.13.0'}
 
-  webpack@5.114.4:
-    resolution: {integrity: sha512-GxrIRtYblZdYnP29h0N/WMG10+2E4vqrsEJV60VPKFitXF4xfUlFF4I9KZviOe1YzNHrIME4Q2N8tIfcCAWw4g==}
+  webpack@5.114.5:
+    resolution: {integrity: sha512-F9lDJQ86MTByGPG4GBbv1h+beOVnSJ3JNNc34RJ8qviAzV9XHAqOa8UlsFIeZ/k6Og3cGDpmAa2YbHfCKUQe+w==}
     engines: {node: '>=10.13.0'}
     hasBin: true
     peerDependencies:
@@ -6645,14 +6655,14 @@ snapshots:
 
   cookie@0.7.2: {}
 
-  copy-webpack-plugin@14.0.0(webpack@5.114.4):
+  copy-webpack-plugin@14.0.0(webpack@5.114.5):
     dependencies:
       glob-parent: 6.0.2
       normalize-path: 3.0.0
       schema-utils: 4.3.3
       serialize-javascript: 7.1.4
       tinyglobby: 0.2.15
-      webpack: 5.114.4(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack-cli@8.0.0)
+      webpack: 5.114.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack-cli@8.0.0)
 
   cross-spawn@7.1.2:
     dependencies:
@@ -6660,7 +6670,7 @@ snapshots:
       shebang-command: 2.0.0
       which: 2.0.2
 
-  css-loader@7.1.5(webpack@5.114.4):
+  css-loader@7.1.5(webpack@5.114.5):
     dependencies:
       icss-utils: 5.1.0(postcss@8.5.32)
       postcss: 8.5.32
@@ -6671,7 +6681,7 @@ snapshots:
       postcss-value-parser: 4.2.0
       semver: 7.8.5
     optionalDependencies:
-      webpack: 5.114.4(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack-cli@8.0.0)
+      webpack: 5.114.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack-cli@8.0.0)
 
   css-select@4.3.0:
     dependencies:
@@ -7587,7 +7597,7 @@ snapshots:
       relateurl: 0.2.7
       terser: 5.51.4
 
-  html-webpack-plugin@5.6.8(webpack@5.114.4):
+  html-webpack-plugin@5.6.8(webpack@5.114.5):
     dependencies:
       '@types/html-minifier-terser': 6.1.0
       html-minifier-terser: 6.1.0
@@ -7595,7 +7605,7 @@ snapshots:
       pretty-error: 4.0.0
       tapable: 2.3.3
     optionalDependencies:
-      webpack: 5.114.4(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack-cli@8.0.0)
+      webpack: 5.114.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack-cli@8.0.0)
 
   htmlparser2@6.1.0:
     dependencies:
@@ -8461,11 +8471,11 @@ snapshots:
 
   min-indent@1.0.1: {}
 
-  mini-css-extract-plugin@2.10.2(webpack@5.114.4):
+  mini-css-extract-plugin@2.10.2(webpack@5.114.5):
     dependencies:
       schema-utils: 4.3.3
       tapable: 2.3.2
-      webpack: 5.114.4(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack-cli@8.0.0)
+      webpack: 5.114.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack-cli@8.0.0)
 
   minimatch@10.2.6:
     dependencies:
@@ -8486,12 +8496,12 @@ snapshots:
 
   minimist@1.2.8: {}
 
-  minimizer-webpack-plugin@5.16.2(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack@5.114.4):
+  minimizer-webpack-plugin@5.16.3(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack@5.114.5):
     dependencies:
       jest-worker: 27.5.1
-      schema-utils: 4.8.7(webpack@5.114.4)
+      schema-utils: 4.8.8(webpack@5.114.5)
       terser: 5.51.4
-      webpack: 5.114.4(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack-cli@8.0.0)
+      webpack: 5.114.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack-cli@8.0.0)
     optionalDependencies:
       clean-css: 5.3.3
       html-minifier-terser: 6.1.0
@@ -8999,14 +9009,23 @@ snapshots:
       ajv-formats: 2.1.1
       ajv-keywords: 5.1.0(ajv@8.20.0)
 
-  schema-utils@4.8.7(webpack@5.114.4):
+  schema-utils@4.8.7(webpack@5.114.5):
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.20.0
       ajv-formats: 3.0.1
       ajv-keywords: 5.1.0(ajv@8.20.0)
     optionalDependencies:
-      webpack: 5.114.4(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack-cli@8.0.0)
+      webpack: 5.114.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack-cli@8.0.0)
+
+  schema-utils@4.8.8(webpack@5.114.5):
+    dependencies:
+      '@types/json-schema': 7.0.15
+      ajv: 8.20.0
+      ajv-formats: 3.0.1
+      ajv-keywords: 5.1.0(ajv@8.20.0)
+    optionalDependencies:
+      webpack: 5.114.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack-cli@8.0.0)
 
   semver@6.3.1: {}
 
@@ -9343,13 +9362,13 @@ snapshots:
       babel-jest: 30.5.2(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       jest-util: 30.5.1
 
-  ts-loader@9.6.2(typescript@6.0.3)(webpack@5.114.4):
+  ts-loader@9.6.2(typescript@6.0.3)(webpack@5.114.5):
     dependencies:
       chalk: 4.1.2
       picomatch: 4.0.4
       source-map: 0.7.6
       typescript: 6.0.3
-      webpack: 5.114.4(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack-cli@8.0.0)
+      webpack: 5.114.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack-cli@8.0.0)
 
   ts-pattern@5.9.2: {}
 
@@ -9514,31 +9533,31 @@ snapshots:
 
   webidl-conversions@7.0.0: {}
 
-  webpack-cli@8.0.0(js-yaml@4.3.2)(json5@2.2.3)(webpack-dev-server@6.4.1)(webpack@5.114.4):
+  webpack-cli@8.0.0(js-yaml@4.3.2)(json5@2.2.3)(webpack-dev-server@6.4.1)(webpack@5.114.5):
     dependencies:
       '@discoveryjs/json-ext': 1.1.0
       commander: 15.1.0
       envinfo: 7.21.0
-      webpack: 5.114.4(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack-cli@8.0.0)
+      webpack: 5.114.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack-cli@8.0.0)
       webpack-merge: 6.0.1
     optionalDependencies:
       js-yaml: 4.3.2
       json5: 2.2.3
-      webpack-dev-server: 6.4.1(supports-color@8.1.1)(webpack-cli@8.0.0)(webpack@5.114.4)
+      webpack-dev-server: 6.4.1(supports-color@8.1.1)(webpack-cli@8.0.0)(webpack@5.114.5)
 
-  webpack-dev-middleware@8.8.0(webpack@5.114.4):
+  webpack-dev-middleware@8.8.0(webpack@5.114.5):
     dependencies:
       memfs: 4.80.0
       mime-db: 1.54.0
-      schema-utils: 4.8.7(webpack@5.114.4)
+      schema-utils: 4.8.7(webpack@5.114.5)
     optionalDependencies:
-      webpack: 5.114.4(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack-cli@8.0.0)
+      webpack: 5.114.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack-cli@8.0.0)
       ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  webpack-dev-server@6.4.1(supports-color@8.1.1)(webpack-cli@8.0.0)(webpack@5.114.4):
+  webpack-dev-server@6.4.1(supports-color@8.1.1)(webpack-cli@8.0.0)(webpack@5.114.5):
     dependencies:
       '@types/connect-history-api-fallback': 1.5.4
       '@types/express': 5.0.6
@@ -9555,14 +9574,14 @@ snapshots:
       open: 11.0.4
       parseurl: 1.3.3
       picomatch: 4.0.7
-      schema-utils: 4.8.7(webpack@5.114.4)
+      schema-utils: 4.8.7(webpack@5.114.5)
       serve-index: 1.9.2(supports-color@8.1.1)
       watchpack: 2.8.1
-      webpack-dev-middleware: 8.8.0(webpack@5.114.4)
+      webpack-dev-middleware: 8.8.0(webpack@5.114.5)
       ws: 8.23.1
     optionalDependencies:
-      webpack: 5.114.4(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack-cli@8.0.0)
-      webpack-cli: 8.0.0(js-yaml@4.3.2)(json5@2.2.3)(webpack-dev-server@6.4.1)(webpack@5.114.4)
+      webpack: 5.114.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack-cli@8.0.0)
+      webpack-cli: 8.0.0(js-yaml@4.3.2)(json5@2.2.3)(webpack-dev-server@6.4.1)(webpack@5.114.5)
     transitivePeerDependencies:
       - bufferutil
       - supports-color
@@ -9576,7 +9595,7 @@ snapshots:
 
   webpack-sources@3.8.1: {}
 
-  webpack@5.114.4(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack-cli@8.0.0):
+  webpack@5.114.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack-cli@8.0.0):
     dependencies:
       '@types/estree': 1.0.9
       '@types/json-schema': 7.0.15
@@ -9589,13 +9608,13 @@ snapshots:
       events: 3.3.0
       graceful-fs: 4.2.12
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.16.2(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack@5.114.4)
-      schema-utils: 4.8.7(webpack@5.114.4)
+      minimizer-webpack-plugin: 5.16.3(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.32)(uglify-js@3.19.3)(webpack@5.114.5)
+      schema-utils: 4.8.8(webpack@5.114.5)
       tapable: 2.3.6
       watchpack: 2.8.1
       webpack-sources: 3.8.1
     optionalDependencies:
-      webpack-cli: 8.0.0(js-yaml@4.3.2)(json5@2.2.3)(webpack-dev-server@6.4.1)(webpack@5.114.4)
+      webpack-cli: 8.0.0(js-yaml@4.3.2)(json5@2.2.3)(webpack-dev-server@6.4.1)(webpack@5.114.5)
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@napi-rs/image'
